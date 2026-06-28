@@ -1,0 +1,56 @@
+<html>
+
+<head>
+
+<title>
+Quality Sign Off
+</title>
+
+<link rel="stylesheet"
+href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+<h1>
+Matching Quality Sign-Off
+</h1>
+
+
+<h2>
+AI Matching Score:
+{{score}} %
+</h2>
+
+
+<h2>
+Status:
+{{status}}
+</h2>
+
+
+{% if status=="APPROVED" %}
+
+<h3>
+✔ Monetization integration did not degrade matching quality
+</h3>
+
+
+{% else %}
+
+<h3>
+Needs improvement
+</h3>
+
+
+{% endif %}
+
+
+
+</body>
+
+
+</html> 
